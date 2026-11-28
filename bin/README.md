@@ -63,7 +63,7 @@ As alterações, os testes e o acompanhamento do desenvolvimento foram realizado
 
 ## Captura de tela
 
-![Quiz Maranhão em execução](imagens/quiz-final.png)
+![Quiz Maranhão em execução](quiz-final.png)
 
 ---
 
