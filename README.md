@@ -63,7 +63,7 @@ O desenvolvimento foi realizado pela participante, com testes e ajustes no códi
 
 Captura de tela
 
-![Quiz Maranhão em execução](imagens/quiz-final.png)
+![Quiz Maranhão em execução](quiz-final.png)
 
 ---
 
